@@ -39,6 +39,6 @@ be tested; real SIE calls happen only with a key set.
 
 - [x] Framework: SIE client (encode/score/extract), agent pipeline, CLI
 - [x] Sample data + README with SIE model map
-- [ ] Real SIE key wired in, first live query
-- [ ] Demo video showing SIE actually running
+- [x] Real SIE key wired in, first live query (2026-12-07: `BAAI/bge-m3` encode 1024-dim, `Qwen/Qwen3-Reranker-0.6B` score, `urchade/gliner_multi-v2.1` extract; evidence in `evidence/live-sie-20261207.md`)
+- [x] Demo video showing SIE actually running (`demo-live.mp4`, 39 s, web UI in live mode + TTS narration; replaces mock `demo-ui.mp4`)
 - [ ] Pitch deck + Geek Space submission (due Dec 7, 23:59)
